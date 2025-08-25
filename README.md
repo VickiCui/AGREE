@@ -1,7 +1,7 @@
 # Attention Grounded Enhancement for Visual Document Retrieval
 
 A fine-grained visual document retrieval model enhanced by MLLM attention grounding.
-![AGREE Architecture](assets/agree_architecuture.pdf)
+![image](assets/method.webp)
 
 ## Setup
 
