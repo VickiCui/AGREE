@@ -1,0 +1,513 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "colpali_train_set",
+  "dataset_size": 54704092898,
+  "description": "",
+  "download_checksums": {
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00000-of-00082.parquet": {
+      "num_bytes": 637951982,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00001-of-00082.parquet": {
+      "num_bytes": 652003507,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00002-of-00082.parquet": {
+      "num_bytes": 631647707,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00003-of-00082.parquet": {
+      "num_bytes": 636743161,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00004-of-00082.parquet": {
+      "num_bytes": 619321130,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00005-of-00082.parquet": {
+      "num_bytes": 657233852,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00006-of-00082.parquet": {
+      "num_bytes": 624901245,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00007-of-00082.parquet": {
+      "num_bytes": 620759126,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00008-of-00082.parquet": {
+      "num_bytes": 642308053,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00009-of-00082.parquet": {
+      "num_bytes": 682351378,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00010-of-00082.parquet": {
+      "num_bytes": 642555636,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00011-of-00082.parquet": {
+      "num_bytes": 654611369,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00012-of-00082.parquet": {
+      "num_bytes": 642278549,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00013-of-00082.parquet": {
+      "num_bytes": 620312627,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00014-of-00082.parquet": {
+      "num_bytes": 647435737,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00015-of-00082.parquet": {
+      "num_bytes": 615655602,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00016-of-00082.parquet": {
+      "num_bytes": 638478402,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00017-of-00082.parquet": {
+      "num_bytes": 624475333,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00018-of-00082.parquet": {
+      "num_bytes": 626413140,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00019-of-00082.parquet": {
+      "num_bytes": 645517496,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00020-of-00082.parquet": {
+      "num_bytes": 655774386,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00021-of-00082.parquet": {
+      "num_bytes": 638182077,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00022-of-00082.parquet": {
+      "num_bytes": 638688054,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00023-of-00082.parquet": {
+      "num_bytes": 623922420,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00024-of-00082.parquet": {
+      "num_bytes": 644532841,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00025-of-00082.parquet": {
+      "num_bytes": 601687722,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00026-of-00082.parquet": {
+      "num_bytes": 614488574,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00027-of-00082.parquet": {
+      "num_bytes": 628676240,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00028-of-00082.parquet": {
+      "num_bytes": 668790831,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00029-of-00082.parquet": {
+      "num_bytes": 631403196,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00030-of-00082.parquet": {
+      "num_bytes": 649257712,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00031-of-00082.parquet": {
+      "num_bytes": 644213547,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00032-of-00082.parquet": {
+      "num_bytes": 654158364,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00033-of-00082.parquet": {
+      "num_bytes": 632233976,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00034-of-00082.parquet": {
+      "num_bytes": 653634907,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00035-of-00082.parquet": {
+      "num_bytes": 614873907,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00036-of-00082.parquet": {
+      "num_bytes": 628185293,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00037-of-00082.parquet": {
+      "num_bytes": 648305331,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00038-of-00082.parquet": {
+      "num_bytes": 643548221,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00039-of-00082.parquet": {
+      "num_bytes": 638224686,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00040-of-00082.parquet": {
+      "num_bytes": 622767255,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00041-of-00082.parquet": {
+      "num_bytes": 654985014,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00042-of-00082.parquet": {
+      "num_bytes": 673459085,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00043-of-00082.parquet": {
+      "num_bytes": 649001086,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00044-of-00082.parquet": {
+      "num_bytes": 654253688,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00045-of-00082.parquet": {
+      "num_bytes": 675831176,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00046-of-00082.parquet": {
+      "num_bytes": 653543830,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00047-of-00082.parquet": {
+      "num_bytes": 630146445,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00048-of-00082.parquet": {
+      "num_bytes": 615583088,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00049-of-00082.parquet": {
+      "num_bytes": 633564326,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00050-of-00082.parquet": {
+      "num_bytes": 637996455,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00051-of-00082.parquet": {
+      "num_bytes": 658006843,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00052-of-00082.parquet": {
+      "num_bytes": 673785273,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00053-of-00082.parquet": {
+      "num_bytes": 649203672,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00054-of-00082.parquet": {
+      "num_bytes": 623064465,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00055-of-00082.parquet": {
+      "num_bytes": 656068283,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00056-of-00082.parquet": {
+      "num_bytes": 662477853,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00057-of-00082.parquet": {
+      "num_bytes": 639672992,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00058-of-00082.parquet": {
+      "num_bytes": 647464299,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00059-of-00082.parquet": {
+      "num_bytes": 617300077,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00060-of-00082.parquet": {
+      "num_bytes": 635059888,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00061-of-00082.parquet": {
+      "num_bytes": 658549108,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00062-of-00082.parquet": {
+      "num_bytes": 640398896,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00063-of-00082.parquet": {
+      "num_bytes": 631305536,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00064-of-00082.parquet": {
+      "num_bytes": 627303614,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00065-of-00082.parquet": {
+      "num_bytes": 650068810,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00066-of-00082.parquet": {
+      "num_bytes": 626981960,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00067-of-00082.parquet": {
+      "num_bytes": 629106069,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00068-of-00082.parquet": {
+      "num_bytes": 628321415,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00069-of-00082.parquet": {
+      "num_bytes": 629078499,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00070-of-00082.parquet": {
+      "num_bytes": 637632436,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00071-of-00082.parquet": {
+      "num_bytes": 627309936,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00072-of-00082.parquet": {
+      "num_bytes": 645624605,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00073-of-00082.parquet": {
+      "num_bytes": 673673156,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00074-of-00082.parquet": {
+      "num_bytes": 637602156,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00075-of-00082.parquet": {
+      "num_bytes": 643783077,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00076-of-00082.parquet": {
+      "num_bytes": 632542855,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00077-of-00082.parquet": {
+      "num_bytes": 618188840,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00078-of-00082.parquet": {
+      "num_bytes": 655094620,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00079-of-00082.parquet": {
+      "num_bytes": 629378845,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00080-of-00082.parquet": {
+      "num_bytes": 651814899,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/train-00081-of-00082.parquet": {
+      "num_bytes": 632954968,
+      "checksum": null
+    },
+    "/home/admin/workspace/aop_lab/app_source/multimodal_rag/data/vidore/colpali_train_set/data/test-00000-of-00001.parquet": {
+      "num_bytes": 219741078,
+      "checksum": null
+    }
+  },
+  "download_size": 52705427788,
+  "features": {
+    "image": {
+      "_type": "Image"
+    },
+    "image_filename": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "query": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "options": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "page": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "model": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "prompt": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer_type": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 107409520686,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 54475721695,
+      "num_examples": 118195,
+      "shard_lengths": [
+        1200,
+        1042,
+        1142,
+        1142,
+        1200,
+        1142,
+        1142,
+        1042,
+        1142,
+        1200,
+        1142,
+        1042,
+        1142,
+        1100,
+        1142,
+        1142,
+        1142,
+        1142,
+        1100,
+        1142,
+        1142,
+        1142,
+        1142,
+        1200,
+        1142,
+        1142,
+        1142,
+        1142,
+        1100,
+        1142,
+        1142,
+        1142,
+        1142,
+        1200,
+        1142,
+        1142,
+        1142,
+        1142,
+        1100,
+        1142,
+        1142,
+        1142,
+        1100,
+        1141,
+        1241,
+        1141,
+        1141,
+        1200,
+        1141,
+        1141,
+        1141,
+        1141,
+        1100,
+        1141,
+        1041,
+        1141,
+        1100,
+        1141,
+        1141,
+        1141,
+        1141,
+        1200,
+        1141,
+        1141,
+        1141,
+        1141,
+        1100,
+        1141,
+        1141,
+        1141,
+        1141,
+        1100,
+        1141,
+        1141,
+        1141,
+        1141,
+        1200,
+        1141,
+        1141,
+        1141,
+        1141,
+        1100,
+        1141,
+        1141,
+        1141,
+        1200,
+        1141,
+        1141,
+        1141,
+        1141,
+        1200,
+        1141,
+        1041,
+        1141,
+        1141,
+        1100,
+        1141,
+        1141,
+        1241,
+        1041,
+        1100,
+        1141,
+        1141,
+        941
+      ],
+      "dataset_name": "colpali_train_set"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 228371203,
+      "num_examples": 500,
+      "dataset_name": "colpali_train_set"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
